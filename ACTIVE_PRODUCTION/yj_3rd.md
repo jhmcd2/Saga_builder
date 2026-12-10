@@ -172,6 +172,10 @@ Cassandra sits on the porch on the rear of Wayne Mannor, Bruce stands inside the
 ## To Be continued
 But until then listen to this rather hyped up disco music ***Let's Celebrate***...plus the pirate sequence its stuck in there. 
 Also, no barn yard animals where harmed in the making of this story...however a few evil scientist did end up being lunch. Which reminds me.  Somwhere in the woods an Owl sleeps in a tree.  And from isnide its stomach if you listen carefully, you can hear... THe Pinky and the Brain, Pinky and the Brain...the Owl, pissed, gets up, flies into the side of the tree ensuring the hit its stomach which stops the singing and triggers a Zoit.  And then another states You're a nincompoop.  
+# Quest for Booty
+Ren: okay...umm, we need to go back to the Trek titles. These Ratchet and Clank Titles are going to get us into trouble. Whose coming up with these anyway...meanwhile at the MAIN STUDIO BUILDING...Clank sits in a chair in front of a computer, giggles and states, well, when the pun fits. 
+
+
 #### NoTE: Vanessa Kapatelis
 #### Note: Extraño (Gregorio de la Vega)
 PolyVox (Local Audiobook Workstation):
